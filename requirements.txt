@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pandas
+openpyxl
+pytesseract
+Pillow
+easyocr
+aiofiles
+httpx
+sqlalchemy
+redis
+rq
+python-dotenv
+openai
+python-magic
